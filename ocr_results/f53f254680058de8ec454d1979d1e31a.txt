@@ -1,0 +1,24 @@
+Cedar Health Clinic
+General & Allergy Clinic
+Contact: +91-90000-12345 Email info@cedarhealthcinic.com
+Doctor's Prescription (Sample / Generated)
+Patient Name: Aarav Chopra
+AgelGender: 28 /M
+Date: 26 October 2025
+Referring Doctor: Dr. P. Joshi
+Allergy Diagnosis:
+- Dust allergy
+Noto: This a randomly generated sampie proscription mentioning allergy elated medicines.
+Medicines / Instructions:
+- Montelukast 10 mg : 1 tablet at nigh for 14 days.
+~ Loratadine 10 mg : 1 tablet once daily for 7 days.
+~ Celrizine 10 mg: 1 tablet at right for 7 days
+- Olopatadine eye drops 0.1%/1 drop : 1 drop in each eye twice daily for 7 days
+Advice:
+1. Avoid known triggers (dust, pets, pollens) where possible.
+2. Use saline nasal inse daily to clear nasal passages.
+3.1f you experience breathing dificuity, swelling of face/lps, or worsening symptoms, seek emergency care immediately
+Signature: Dr. P. Joshi
+Registration No: MD-XXXXX
+Disclaimer: Ths document s automaticaly generated for sampl/demo purposes ony and s NOT a real medical proscrpfon. Aways cons a
+

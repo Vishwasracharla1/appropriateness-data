@@ -1,0 +1,19 @@
+Patient Prescription: Conversation between Doctor
+and Patient
+
+Doctor: Hello, Mr. John. Let's go over your prescription details and check a few important aspects of
+Jour reatment. Patient: Sure, Doctor. Doctor: Firs, kts tak about “allergies. You have
+mentioned an allergy to penicillin and peanuts. We wil ensure that ro medications you're
+prescribed wil contain these substances. Patient: Yes, | am very cautious about hat. Doctor: Good.
+Now, about “drug-drug interactions. Your medications Metformin and Atorvastatin should not
+interact adversely with each other. However, we need to make sure you're avoiding grapefrut juice
+with Atorvastatin, as it can cause problems. Patient: ll make sure to avoid it. Doclor: Regarding
+“formudary compliance", al your prescribed medications are covered by your curtert pian, so
+here are no issues there. All your medications have been approved. Patient: That's reassuring!
+Doctor: Now, about **contraindications*”. You shoud avoid taking NSAIDS, especialy because you
+have renal impairment. This is important to protect your kidney function. Patient: l avoid them,
+thank you. Doctor: Lasty, | wil review your *‘ageweight/abs appropriateness with the lates ab
+resus to adjust dosages as neaded. Its something we will finalize soon. Patient: Sounds great
+Thank you for the cary on my treatment plan, Doctor. Doctor: Youre welcome, Mir. John. Ifyou
+have any concerns, don’ hesitate to contact me. We wil follow up with the necessary tests soon
+
